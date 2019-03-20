@@ -4,7 +4,7 @@ WeTravel, an AirBnB clone, is an online application that allows users to offer a
 
 ## 1. Hosting on Heroku
 **Due: Tuesday 03/26/2019**
-## 2. New account creation, login, and guest/demo login
+## 2. Sign Up, Log In, and Demo Log In
 **Due: Wednesday 03/27/2019, 1 day**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
