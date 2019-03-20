@@ -1,6 +1,6 @@
 # WeTravel Document
 
-## WeTravel Live(Coming Soon)
+WeTravel Live(Coming Soon)
 * MVP List
 * Schema
 * Sample State
