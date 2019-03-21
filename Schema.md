@@ -10,6 +10,7 @@
 | fname | String | Not Null |
 | lname | String | Not Null |
 | Introduction | Text | Not Null |
+| Profile_pic | String | Not Null |
 | Location_id | Integer | Not Null, Foreign Key |
 | Created_at | Datetime | Not Null |
 | Updated_at | Datetime | Not Null |
@@ -29,6 +30,7 @@
 | Price | Float | Not Null |
 | Description | Text | Not Null |
 | Amenities | Array | Not Null |
+| Pictures | Array | Not Null |
 | Created_at | Datetime | Not Null |
 | Updated_at | Datetime | Not Null |
 
