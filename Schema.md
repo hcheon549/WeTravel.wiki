@@ -7,11 +7,11 @@
 | `Username` | String | Not Null, Unique, Index |
 | `Password_Digest` | String | Not Null |
 | `Session_Token` | String | Not Null, Index |
-| `fname` | String | Not Null |
-| `lname` | String | Not Null |
-| `Introduction` | Text | Not Null |
-| `Profile_pic` | String | Not Null |
-| `Location_id` | Integer | Not Null, Foreign Key |
+| `fname` | String | |
+| `lname` | String | |
+| `Introduction` | Text | |
+| `Profile_pic` | String | |
+| `Location_id` | Integer | |
 | `Created_at` | Datetime | Not Null |
 | `Updated_at` | Datetime | Not Null |
 
