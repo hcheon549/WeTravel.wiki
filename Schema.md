@@ -50,6 +50,7 @@
 | `id` | Integer | Primary Key |
 | `Author_id` | Integer | Not Null, Foreign Key, Index |
 | `Listing_id` | Integer | Not Null, Foreign Key, Index |
+| `Rental_id` | Integer | Not Null, Foreign Key, Index |
 | `Body` | Text | Not Null |
 | `Rating` | Integer | Not Null |
 
