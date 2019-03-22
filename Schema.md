@@ -20,7 +20,8 @@
 | ------------- | --------- | ------ |
 | `id` | Integer | Primary Key |
 | `Host_id` | Integer | Not Null, Foreign Key, Index |
-| `Location_id` | Integer | Not Null, Foreign Key, Index |
+| `Lat` | Float | Not Null |
+| `Long` | Float | Not Null |
 | `Title` | String | Not Null |
 | `Type` | String | Not Null(Entire house/shared room) |
 | `Num_guest` | Integer | Not Null |
@@ -28,8 +29,6 @@
 | `Num_bed` | Integer | Not Null |
 | `Price` | Float | Not Null |
 | `Description` | Text | Not Null |
-| `Amenities` | Array | Not Null |
-| `Pictures` | Array | Not Null |
 | `Created_at` | Datetime | Not Null |
 | `Updated_at` | Datetime | Not Null |
 
@@ -54,9 +53,5 @@
 | `Body` | Text | Not Null |
 | `Rating` | Integer | Not Null |
 
-## `Locations`
-| Column Name   | Data Type | Detail |
-| ------------- | --------- | ------ |
-| `id` | Integer | Primary Key, Index |
-| `City` | String | Not Null |
-| `State` | String | Not Null |
+## 'Amenities' (Bonus)
+## 'Listings-Amenities' (Bonus)
