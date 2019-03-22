@@ -10,7 +10,6 @@
 | `fname` | String | |
 | `lname` | String | |
 | `Introduction` | Text | |
-| `Profile_pic` | String | |
 | `Location_id` | Integer | |
 | `Created_at` | Datetime | Not Null |
 | `Updated_at` | Datetime | Not Null |
