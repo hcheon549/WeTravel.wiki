@@ -4,7 +4,7 @@
 | Column Name   | Data Type | Detail |
 | ------------- | --------- | ------ |
 | `id` | Integer | Primary Key |
-| `Username` | String | Not Null, Unique, Index |
+| `Email` | String | Not Null, Unique, Index |
 | `Password_Digest` | String | Not Null |
 | `Session_Token` | String | Not Null, Index |
 | `fname` | String | |
