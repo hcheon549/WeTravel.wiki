@@ -10,7 +10,6 @@
 | `fname` | String | |
 | `lname` | String | |
 | `Introduction` | Text | |
-| `Location_id` | Integer | |
 | `Created_at` | Datetime | Not Null |
 | `Updated_at` | Datetime | Not Null |
 
