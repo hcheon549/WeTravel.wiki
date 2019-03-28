@@ -7,8 +7,8 @@
 | `Email` | String | Not Null, Unique, Index |
 | `Password_Digest` | String | Not Null |
 | `Session_Token` | String | Not Null, Index |
-| `fname` | String | |
-| `lname` | String | |
+| `fname` | String | Not Null |
+| `lname` | String | Not Null |
 | `Introduction` | Text | |
 | `Created_at` | Datetime | Not Null |
 | `Updated_at` | Datetime | Not Null |
