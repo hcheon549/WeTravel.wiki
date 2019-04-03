@@ -12,7 +12,6 @@ WeTravel, an AirBnB clone, is an online application that allows users to offer a
 * Users can't use certain features without logging in (booking and reviewing)
 ## 3. Spots
 **Due: Friday 3/29/2019, 2 days**
-* Hosts can upload spots
 * Users can search for spots
 ## 4. Bookings
 **Due: Sunday 3/31/2019, 2days**
